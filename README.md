@@ -58,3 +58,10 @@ This public edition extracts the matching and questionnaire modules from Aayush 
 The band, room and contact placeholders are synthetic. The original application also supports an operator workflow for collecting and storing profiles. This public edition demonstrates the comparison and handoff entirely on the client. All counts in the walkthrough come from the example profiles.
 
 Barlow Condensed is bundled under the [SIL Open Font License](assets/Barlow-Condensed-OFL.txt).
+
+## Next improvements
+
+- **Shareable advance links.** Encode both profiles in the URL so a tour manager can send a venue the exact report they are looking at.
+- **Exportable day sheet.** Turn the open gaps and confirmations into a one-page PDF the crew can print for load-in.
+- **Stage plot and input list import.** Read a band's existing input list or stage plot PDF instead of asking them to fill in the questionnaire again.
+- **Venue inventory history.** Keep earlier answers for a room so each new advance starts from what the venue already confirmed.
